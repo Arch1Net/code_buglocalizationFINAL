@@ -1,0 +1,48 @@
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers and Pre-trained Models
+transformers>=4.30.0
+tokenizers>=0.13.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# Java Parsing
+javalang>=0.13.0
+tree-sitter>=0.20.0
+
+# Experiment Tracking
+wandb>=0.15.0
+tensorboard>=2.13.0
+
+# API and CLI
+fastapi>=0.100.0
+uvicorn>=0.22.0
+typer>=0.9.0
+rich>=13.0.0
+
+# ONNX Export
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Jupyter
+jupyter>=1.0.0
+ipywidgets>=8.0.0
